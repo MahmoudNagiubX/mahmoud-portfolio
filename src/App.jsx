@@ -29,9 +29,9 @@ const portfolio = {
   shortName: "Mahmoud Nagiub",
   title: "Software Engineer | AI Engineer",
   headline:
-    "Building intelligent digital products with software engineering discipline, strong data foundations, and applied machine learning.",
+    "I build robots, apps and AI tools that people can actually use.",
   intro:
-    "Software Engineering student specializing in Data Science with hands-on experience in machine learning, data analytics, model deployment, and dashboard development. I focus on turning data into practical systems that are useful, measurable, and production-minded.",
+    "Software Engineering student specializing in Data Science with hands-on experience in machine learning, data analytics, mobile apps and robotics. I like taking a project all the way from an idea to something you can hold, open or talk to.",
   location: "Cairo, Egypt",
   email: "mahmoud.nagib09@gmail.com",
   phone: "+20 1011534328",
@@ -42,13 +42,13 @@ const portfolio = {
   stats: [
     { label: "CGPA", value: "3.87 / 4.0" },
     { label: "Internship", value: "120 hrs" },
-    { label: "ML Accuracy", value: "96%" },
+    { label: "Made in ECU, with INNO", value: "1st place" },
     { label: "Focus", value: "AI & Software Engineering" },
   ],
   about: [
     "I am a Software Engineering student at the Egyptian Chinese University with a Data Science specialization and a strong interest in building intelligent systems that connect software engineering, analytics, and machine learning.",
     "My work combines clean implementation with applied AI, from data preprocessing and model development to dashboarding, APIs, and end-to-end deployment workflows.",
-    "I aim to grow into a high-impact engineer who can design robust products, extract insight from data, and build AI-powered solutions that solve meaningful real-world problems.",
+    "My recent projects include a campus guide robot, a kitchen scale that keeps a food diary, and a health screening prototype that explains its results.",
   ],
   skills: {
     "Programming Languages": ["Python", "SQL", "JavaScript"],
@@ -89,188 +89,156 @@ const portfolio = {
   },
   projects: [
     {
-      title: "NeuroLearn",
-      category: "AI",
-      subtitle: "AI-Powered Student Intelligence Portal",
+      title: "INNO Campus Guide Robot",
+      category: "Robotics",
+      subtitle: "Voice guide for a university robot",
+      image: `${import.meta.env.BASE_URL}projects/inno.webp`,
       description:
-        "A research-heavy, engineering-focused academic platform designed to help university students study smarter through adaptive learning, retrieval-augmented assistance, AI code analysis, and productivity intelligence.",
+        "A robot that listens for \"Hey INNO\", answers questions about the campus out loud and can send itself to the right place. It won 1st place overall at Made in ECU.",
       problem:
-        "Students often rely on disconnected tools for studying, research, note-taking, coding practice, and progress tracking. NeuroLearn brings these workflows into one AI-native system focused on independent learning.",
+        "New students and visitors struggle to find rooms, labs and staff on a large campus.",
       features: [
-        "RAG-based study assistant for PDFs, slides, and notes",
-        "Adaptive learning engine with quiz generation and mastery prediction",
-        "AI code interview analyzer with evaluation and optimization guidance",
-        "Research paper assistant for summarization, comparison, and gap discovery",
-        "Analytics dashboard for mastery, productivity, burnout risk, and exam readiness",
+        "Wake word that runs on the robot itself",
+        "Answers from the university's own data first",
+        "English, with optional Egyptian Arabic",
+        "Only drives to known destinations",
       ],
-      tech: [
-        "React",
-        "Python",
-        "RAG",
-        "Transformer Embeddings",
-        "FAISS",
-        "Pinecone",
-        "Bayesian Knowledge Tracing",
-        "Item Response Theory",
-        "Reinforcement Learning",
-      ],
-      github: "https://github.com/MahmoudNagiubX/NeuroLearn",
+      tech: ["Python", "Raspberry Pi 5", "Pipecat", "Deepgram", "SQLite"],
+      github: "https://github.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot",
       demo: "",
     },
     {
-      title: "Egypt Smart City Digital Twin",
-      category: "AI",
-      subtitle: "AI-Powered Urban Intelligence Platform",
+      title: "Smart Nutrition Scale",
+      category: "Hardware",
+      subtitle: "A kitchen scale that keeps a food diary",
+      image: `${import.meta.env.BASE_URL}projects/scale.webp`,
       description:
-        "An advanced urban intelligence platform that creates a digital twin of an Egyptian city district, enabling monitoring, early issue detection, and predictive decision support through integrated geospatial and AI workflows.",
+        "A real scale with a camera and a phone app. You place a food, confirm what the camera suggests, and the app logs its weight and nutrition.",
       problem:
-        "Urban infrastructure, transportation, environmental sensing, satellite imagery, and citizen feedback are often fragmented across systems, making proactive planning and risk response difficult.",
+        "Food apps guess portion sizes. This one measures them.",
       features: [
-        "Digital twin modeling for a selected city district",
-        "Multimodal data integration across infrastructure, transport, environment, and citizen feedback",
-        "Urban risk prediction for flooding, congestion, waste, and infrastructure issues",
-        "Computer vision, NLP, and geospatial analytics within one decision-support vision",
-        "Interactive dashboard direction for planners, authorities, and researchers",
+        "Recognises 14 foods, and you confirm each one",
+        "Nutrition values from USDA records",
+        "Signed readings from the ESP32 scale",
+        "Flutter app with goals and a meal diary",
       ],
-      tech: [
-        "Machine Learning",
-        "Computer Vision",
-        "Natural Language Processing",
-        "Geospatial Analytics",
-        "Digital Twin Systems",
-        "Data Integration",
+      tech: ["Flutter", "FastAPI", "ESP32", "YOLO", "OpenCV"],
+      github: "https://github.com/MahmoudNagiubX/Smart-Nutrition-Scale",
+      demo: "",
+    },
+    {
+      title: "MDDS 2.0",
+      category: "AI",
+      subtitle: "Multi-disease screening, research prototype",
+      image: `${import.meta.env.BASE_URL}projects/mdds.webp`,
+      description:
+        "A web app that screens for heart disease, diabetes, kidney disease and brain tumours with five trained models, and explains each result in plain language. It is educational and not a diagnosis.",
+      problem:
+        "Screening tools usually cover one condition and rarely explain their answer.",
+      features: [
+        "Health questionnaires with the reasons behind each result",
+        "Brain MRI classification and outlining",
+        "PDF reports and history",
+        "Optional assistant based on MedlinePlus and DailyMed",
       ],
+      tech: ["Flask", "React", "CatBoost", "PyTorch", "Docker"],
+      github: "https://github.com/MahmoudNagiubX/MDDS-2.0",
+      demo: "",
+    },
+    {
+      title: "GradTrack",
+      category: "Software",
+      subtitle: "Built by a team of four",
+      image: `${import.meta.env.BASE_URL}projects/gradtrack.webp`,
+      description:
+        "A web and Android app where students, supervisors and coordinators follow graduation projects together, from the first proposal to the final review.",
+      problem:
+        "Teams, supervisors and coordinators lose track of deadlines, files and feedback across chats and spreadsheets.",
+      features: [
+        "Milestones, tasks and reviews in one place",
+        "Separate views for each role",
+        "Web app and Android app",
+        "Automated tests on every change",
+      ],
+      tech: ["React", "FastAPI", "PostgreSQL", "Android"],
+      github: "https://github.com/MahmoudNagiubX/GradTrack",
+      demo: "",
+    },
+    {
+      title: "Smart Life Planner",
+      category: "Software",
+      subtitle: "Tasks, habits, notes, focus and prayer",
+      image: `${import.meta.env.BASE_URL}projects/planner.webp`,
+      description:
+        "A Flutter app that brings tasks, habits, notes, a focus timer and prayer times together, then suggests a realistic plan for the day, in English and Arabic.",
+      problem:
+        "Most people keep these in separate apps that know nothing about each other.",
+      features: [
+        "Lists, calendar, Kanban and timelines",
+        "Habit streaks and focus sessions",
+        "Prayer times, Qibla and Ramadan goals",
+        "Suggested daily plan",
+      ],
+      tech: ["Flutter", "FastAPI", "PostgreSQL"],
+      github: "https://github.com/MahmoudNagiubX/Smart-Life-Planner",
+      demo: "",
+    },
+    {
+      title: "Geo Weather",
+      category: "AI",
+      subtitle: "Rain and heat risk map of Nasr City, Cairo",
+      image: `${import.meta.env.BASE_URL}projects/geo.webp`,
+      description:
+        "A map that divides Nasr City into 411 zones and shows which ones are more exposed to rain or heat, why, and which route avoids the worst of it. A study prototype, not an official warning.",
+      problem:
+        "A weather app gives one temperature for the whole city. Risk changes from street to street.",
+      features: [
+        "Rain and heat score for every zone",
+        "Reasons behind each score",
+        "Safer route comparison",
+        "Live forecast and air quality",
+      ],
+      tech: ["React", "MapLibre", "FastAPI", "scikit-learn", "GeoPandas"],
       github: "https://github.com/MahmoudNagiubX/Egypt-Smart-City-Digital-Twin",
       demo: "",
     },
     {
-      title: "Quanta Compiler",
-      category: "Software",
-      subtitle: "Compiler Design & Language Engineering Project",
+      title: "Space Invaders",
+      category: "Games",
+      subtitle: "Arcade game in C++",
+      image: `${import.meta.env.BASE_URL}projects/invaders.webp`,
       description:
-        "A university compiler engineering project focused on building a complete statically typed C-like programming language from scratch, with a structured pipeline from source code to executable output.",
+        "My version of the arcade classic, with 75 aliens, shields that break piece by piece and a saved high score. There is a Windows download.",
       problem:
-        "Compiler construction requires much more than parsing syntax. It needs language design, semantic validation, intermediate representation, optimization strategy, and backend execution planning.",
+        "A way to practise object-oriented design on something people can play.",
       features: [
-        "Custom programming language design with Quanta syntax and tooling",
-        "Three-stage compiler pipeline: frontend, middle-end, and backend",
-        "Lexer, parser, AST construction, semantic analysis, and IR generation",
-        "Planned LLVM-oriented backend workflow for executable generation",
-        "Extended ecosystem vision including Quanta Studio, language server, and AI assistant",
+        "Three kinds of alien and a mystery ship",
+        "Breakable shields",
+        "Saved high score",
       ],
-      tech: [
-        "Python",
-        "Compiler Design",
-        "LLVM",
-        "Recursive Descent Parsing",
-        "Lark",
-        "React",
-        "Monaco Editor",
-        "FastAPI",
-      ],
-      github: "https://github.com/MahmoudNagiubX/Quanta-Compiler",
-      demo: "",
-    },
-    {
-      title: "Navigator Robot",
-      category: "AI",
-      subtitle: "Python Robotics Navigation Project",
-      description:
-        "A robotics-oriented navigation project centered on intelligent movement and guidance logic in a Python-based implementation.",
-      problem:
-        "Navigation robots require reliable control logic and structured project organization to support autonomous guidance workflows.",
-      features: [
-        "Navigation-focused robotics project structure",
-        "Python implementation foundation",
-        "Autonomous guidance direction",
-      ],
-      tech: ["Python", "Robotics", "Navigation Systems"],
-      github: "https://github.com/MahmoudNagiubX/Navigator-Robot",
-      demo: "",
-    },
-    {
-      title: "Multi-Disease Detection System",
-      category: "AI",
-      subtitle: "Healthcare AI Screening Platform",
-      description:
-        "A robust healthcare web application that combines machine learning, deep learning, and conversational AI to support early screening and risk assessment for critical health conditions.",
-      problem:
-        "Medical screening tools are often isolated by task. This project unifies tabular prediction, medical imaging analysis, reporting, and conversational support in one integrated user experience.",
-      features: [
-        "Heart disease risk assessment using a Random Forest classifier",
-        "Brain tumor MRI classification using a TensorFlow/Keras CNN",
-        "Confidence-based outputs with tailored result explanations",
-        "AI medical assistant powered by Groq Cloud with context-aware response flow",
-        "Secure user experience with authentication and PDF report generation",
-      ],
-      tech: [
-        "Python",
-        "Flask",
-        "Scikit-learn",
-        "TensorFlow",
-        "Keras",
-        "CNNs",
-        "Groq API",
-        "HTML",
-        "CSS",
-        "JavaScript",
-      ],
-      github: "https://github.com/MahmoudNagiubX/Multi-Disease-Detection-System",
-      demo: "",
-    },
-    
-    {
-      title: "Space Invaders Game",
-      category: "Software",
-      subtitle: "C++ Arcade Game with Raylib",
-      description:
-        "A modern recreation of the classic Space Invaders arcade experience, built in C++ using Raylib with gameplay systems, scoring, audio, and restart flow.",
-      problem:
-        "Arcade games are excellent for demonstrating control flow, collision handling, event-driven interaction, and structured gameplay programming in C++.",
-      features: [
-        "Player spaceship movement and shooting mechanics",
-        "Enemy invader waves with collision handling",
-        "Score tracking and game-over flow",
-        "Sound effects, background music, and custom sprite assets",
-        "Built with Raylib for lightweight 2D game development",
-      ],
-      tech: ["C++", "Raylib", "Game Development", "2D Gameplay Programming"],
+      tech: ["C++", "raylib"],
       github: "https://github.com/MahmoudNagiubX/Space-Invaders-Game",
       demo: "",
+      download: "https://github.com/MahmoudNagiubX/Space-Invaders-Game/releases/latest",
     },
     {
-      title: "Super Mango Game",
-      category: "Software",
-      subtitle: "Interactive C++ Game Project",
+      title: "Super Mango",
+      category: "Games",
+      subtitle: "2D platform game in C++",
+      image: `${import.meta.env.BASE_URL}projects/mango.webp`,
       description:
-        "A public game development project that showcases interactive programming, gameplay structure, and object-oriented implementation in C++.",
+        "A pixel-art platform game with two levels, enemies and coins, written without a game engine. There is a Windows download.",
       problem:
-        "Game projects help demonstrate how programming fundamentals translate into playable systems with rules, objects, and interaction loops.",
+        "A way to learn movement, collisions and animation from scratch.",
       features: [
-        "Interactive gameplay-oriented project structure",
-        "Object-oriented programming direction",
-        "Public game repository for portfolio presentation",
+        "Two levels with their own hazards",
+        "Lives, health and score",
+        "Animated characters",
       ],
-      tech: ["C++", "Game Development", "OOP"],
+      tech: ["C++", "raylib"],
       github: "https://github.com/MahmoudNagiubX/Super-Mango-Game",
       demo: "",
-    },
-    {
-      title: "Pong Game",
-      category: "Software",
-      subtitle: "C++ Arcade Programming Project",
-      description:
-        "A C++ implementation of the classic Pong concept, built as a lightweight arcade programming project and released under the MIT License.",
-      problem:
-        "Simple arcade games are strong exercises for practicing loops, input handling, game state updates, and core interactive logic.",
-      features: [
-        "Classic Pong-style gameplay implementation",
-        "C++ arcade programming workflow",
-        "Public repository with executable and preview assets",
-      ],
-      tech: ["C++", "Game Development"],
-      github: "https://github.com/MahmoudNagiubX/Pong-Game",
-      demo: "",
+      download: "https://github.com/MahmoudNagiubX/Super-Mango-Game/releases/latest",
     },
   ],
   experience: [
@@ -307,34 +275,34 @@ const portfolio = {
     "Data Analytics Intern — Elevvo",
   ],
   achievements: [
-    "Built AI and analytics projects spanning healthcare prediction and business intelligence.",
-    "Developed both model-centric and dashboard-centric solutions with practical deployment thinking.",
-    "Maintains a strong academic record while building hands-on technical experience.",
+    "1st place overall at Made in ECU with INNO, the campus guide robot.",
+    "Took a kitchen scale from its circuit to a working phone app.",
+    "CGPA of 3.87 / 4.0 in Software Engineering.",
   ],
   featuredRepos: [
     {
-      name: "NeuroLearn",
-      description: "AI-native student intelligence platform with RAG, adaptive learning, research support, and productivity analytics.",
-      link: "https://github.com/MahmoudNagiubX/NeuroLearn",
-      tag: "Featured AI",
+      name: "INNO Campus Guide Robot",
+      description: "Campus voice robot. 1st place overall at Made in ECU.",
+      link: "https://github.com/MahmoudNagiubX/Intelligent-Campus-Guide-Robot",
+      tag: "Robotics",
     },
     {
-      name: "Egypt-Smart-City-Digital-Twin",
-      description: "Urban intelligence platform combining digital twin thinking with multimodal AI and geospatial monitoring.",
-      link: "https://github.com/MahmoudNagiubX/Egypt-Smart-City-Digital-Twin",
-      tag: "Featured Vision",
+      name: "Smart Nutrition Scale",
+      description: "A kitchen scale, camera and app that log what you eat.",
+      link: "https://github.com/MahmoudNagiubX/Smart-Nutrition-Scale",
+      tag: "Hardware",
     },
     {
-      name: "Quanta-Compiler",
-      description: "Compiler engineering project spanning language design, parsing, IR, backend planning, and development tooling.",
-      link: "https://github.com/MahmoudNagiubX/Quanta-Compiler",
-      tag: "Featured Software",
+      name: "MDDS 2.0",
+      description: "Screening prototype with five trained models and explained results.",
+      link: "https://github.com/MahmoudNagiubX/MDDS-2.0",
+      tag: "AI",
     },
     {
-      name: "Multi-Disease-Detection-System",
-      description: "Integrated healthcare AI platform combining ML, CNN-based imaging, reporting, and conversational assistance.",
-      link: "https://github.com/MahmoudNagiubX/Multi-Disease-Detection-System",
-      tag: "Featured AI",
+      name: "GradTrack",
+      description: "Graduation project management for students and supervisors.",
+      link: "https://github.com/MahmoudNagiubX/GradTrack",
+      tag: "Software",
     },
   ],
 };
@@ -756,7 +724,7 @@ function App() {
           <SectionHeading
             eyebrow="About"
             title="Engineering mindset with AI ambition"
-            description="A concise profile designed to show technical depth, practical thinking, and long-term growth potential."
+            description="Who I am and what I like to build."
           />
 
           <div className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
@@ -814,7 +782,7 @@ function App() {
           <SectionHeading
             eyebrow="Skills"
             title="A balanced technical stack"
-            description="Organized to help recruiters quickly understand the range of engineering, analytics, and AI capabilities."
+            description="The tools and languages I work with."
           />
 
           <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
@@ -870,7 +838,7 @@ function App() {
             <SectionHeading
               eyebrow="Projects"
               title="Proof through shipped work"
-              description="Selected projects that highlight the ability to combine AI, analytics, software implementation, and product thinking."
+              description="Robots, apps, AI and games. Each one links to its code, screenshots and setup guide."
             />
 
             <div className="flex flex-wrap gap-2">
@@ -908,7 +876,15 @@ function App() {
                   <span className="text-xs uppercase tracking-[0.2em] text-slate-500">{project.subtitle}</span>
                 </div>
 
-                <h3 className="mt-4 text-2xl font-semibold text-white">{project.title}</h3>
+                <img
+                  src={project.image}
+                  alt=""
+                  loading="lazy"
+                  width="1600"
+                  height="480"
+                  className="mt-5 h-auto w-full rounded-2xl border border-white/10"
+                />
+                <h3 className="mt-5 text-2xl font-semibold text-white">{project.title}</h3>
                 <p className="mt-3 text-sm leading-7 text-slate-300">{project.description}</p>
 
                 <div className="mt-5 rounded-2xl border border-white/10 bg-slate-900/60 p-4">
@@ -948,6 +924,16 @@ function App() {
                   >
                     <Github className="h-4 w-4" /> GitHub
                   </a>
+                  {project.download && (
+                    <a
+                      href={project.download}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-2.5 text-sm text-slate-200 transition hover:bg-white/10"
+                    >
+                      <Download className="h-4 w-4" /> Download for Windows
+                    </a>
+                  )}
                   {project.demo && (
                     <a
                       href={project.demo}
@@ -968,7 +954,7 @@ function App() {
           <SectionHeading
             eyebrow="Journey"
             title="Education and experience"
-            description="A clean timeline that communicates both academic excellence and practical industry exposure."
+            description="Where I have studied and trained."
           />
 
           <div className="relative mx-auto max-w-4xl">
@@ -1019,7 +1005,7 @@ function App() {
           <SectionHeading
             eyebrow="Credentials"
             title="Certifications and achievements"
-            description="A concise credibility layer that reinforces commitment to continuous learning and technical growth."
+            description="Courses and certificates I have completed."
           />
 
           <div className="grid gap-6 lg:grid-cols-[1fr_0.95fr]">
@@ -1075,7 +1061,7 @@ function App() {
           <SectionHeading
             eyebrow="Presence"
             title="GitHub and coding footprint"
-            description="Designed to make technical activity easier to scan while leaving room for future automation and API-powered stats."
+            description="The repositories to look at first."
           />
 
           <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
@@ -1121,12 +1107,6 @@ function App() {
                 </a>
               </div>
 
-              <div className="mt-6 rounded-[1.5rem] border border-dashed border-white/10 bg-slate-900/40 p-5">
-                <p className="text-sm font-medium text-white">Future enhancement</p>
-                <p className="mt-2 text-sm leading-7 text-slate-400">
-                  This block is intentionally ready for GitHub API integration to show live repositories, contribution data, pinned projects, or coding stats.
-                </p>
-              </div>
             </motion.div>
 
             <div className="grid gap-5">
@@ -1161,7 +1141,7 @@ function App() {
           <SectionHeading
             eyebrow="Contact"
             title="Let’s build something meaningful"
-            description="This section is intentionally professional and simple so recruiters can take action quickly."
+            description="Have a question, an idea or a role in mind? Send me a message."
           />
 
           <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
@@ -1212,12 +1192,15 @@ function App() {
               className="rounded-[2rem] border border-white/10 bg-white/5 p-7 backdrop-blur-xl"
               onSubmit={(e) => {
                 e.preventDefault();
-                window.location.href = `mailto:${portfolio.email}?subject=Portfolio Inquiry from Website`;
+                const form = new FormData(e.currentTarget);
+                const subject = form.get("subject") || "Message from your portfolio";
+                const body = `${form.get("message")}\n\n${form.get("name")}\n${form.get("email")}`;
+                window.location.href = `mailto:${portfolio.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
               }}
             >
               <h3 className="text-xl font-semibold text-white">Send a Message</h3>
               <p className="mt-2 text-sm leading-7 text-slate-400">
-                This contact form currently opens the visitor’s email client. It can later be connected to Formspree, EmailJS, or a custom backend.
+                This button opens your email app.
               </p>
 
               <div className="mt-6 grid gap-4 md:grid-cols-2">
@@ -1225,6 +1208,8 @@ function App() {
                   <label className="mb-2 block text-sm text-slate-300">Your Name</label>
                   <input
                     type="text"
+                    name="name"
+                    aria-label="Your name"
                     placeholder="John Doe"
                     className="w-full rounded-2xl border border-white/10 bg-slate-900/70 px-4 py-3 text-sm text-white outline-none transition placeholder:text-slate-500 focus:border-fuchsia-300/40"
                   />
@@ -1233,6 +1218,8 @@ function App() {
                   <label className="mb-2 block text-sm text-slate-300">Your Email</label>
                   <input
                     type="email"
+                    name="email"
+                    aria-label="Your email"
                     placeholder="john@example.com"
                     className="w-full rounded-2xl border border-white/10 bg-slate-900/70 px-4 py-3 text-sm text-white outline-none transition placeholder:text-slate-500 focus:border-fuchsia-300/40"
                   />
@@ -1243,7 +1230,9 @@ function App() {
                 <label className="mb-2 block text-sm text-slate-300">Subject</label>
                 <input
                   type="text"
-                  placeholder="Opportunity / Collaboration"
+                  name="subject"
+                    aria-label="Subject"
+                    placeholder="Opportunity / Collaboration"
                   className="w-full rounded-2xl border border-white/10 bg-slate-900/70 px-4 py-3 text-sm text-white outline-none transition placeholder:text-slate-500 focus:border-fuchsia-300/40"
                 />
               </div>
@@ -1252,7 +1241,9 @@ function App() {
                 <label className="mb-2 block text-sm text-slate-300">Message</label>
                 <textarea
                   rows={6}
-                  placeholder="Tell me about your project, role, or opportunity..."
+                  name="message"
+                    aria-label="Message"
+                    placeholder="Tell me about your project, role, or opportunity..."
                   className="w-full rounded-2xl border border-white/10 bg-slate-900/70 px-4 py-3 text-sm text-white outline-none transition placeholder:text-slate-500 focus:border-fuchsia-300/40"
                 />
               </div>
@@ -1270,7 +1261,7 @@ function App() {
 
       <footer className="border-t border-white/10 bg-slate-950/80">
         <div className="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-8 text-sm text-slate-400 md:flex-row md:items-center md:justify-between lg:px-8">
-          <p>© {new Date().getFullYear()} {portfolio.shortName}. Crafted for a strong software and AI personal brand.</p>
+          <p>© {new Date().getFullYear()} {portfolio.shortName}.</p>
           <div className="flex items-center gap-4">
             <a href={portfolio.github} target="_blank" rel="noreferrer" className="hover:text-white">GitHub</a>
             <a href={portfolio.linkedin} target="_blank" rel="noreferrer" className="hover:text-white">LinkedIn</a>
